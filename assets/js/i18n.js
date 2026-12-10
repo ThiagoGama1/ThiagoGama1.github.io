@@ -25,7 +25,7 @@ window.TG_I18N = {
     "hero.lede": "Construo sistemas web, APIs e ferramentas com IA generativa, principalmente em Go. O que eu faço na Rede Tribuna roda em produção e é usado todo dia pela redação, pelo RH e pelas rádios do grupo.",
     "hero.ctaProjects": "Ver projetos",
     "hero.ctaCv": "Baixar CV",
-    "hero.cvHref": "assets/Curriculo_Thiago_Gama_v7.pdf",
+    "hero.cvHref": "assets/Curriculo_Thiago_Gama_v8.pdf",
 
     "stats.systems": "sistemas e ferramentas em produção",
     "stats.users": "colaboradores usam meus sistemas",
@@ -165,7 +165,7 @@ window.TG_I18N = {
     "hero.lede": "I build web systems, APIs and generative AI tools, mostly in Go. What I make at Rede Tribuna runs in production and gets used every day by the newsroom, HR and the group's radio stations.",
     "hero.ctaProjects": "See projects",
     "hero.ctaCv": "Download CV",
-    "hero.cvHref": "assets/Thiago_Gama_Resume_EN_v7.pdf",
+    "hero.cvHref": "assets/Thiago_Gama_Resume_EN_v8.pdf",
 
     "stats.systems": "systems and tools in production",
     "stats.users": "employees rely on systems I built",
