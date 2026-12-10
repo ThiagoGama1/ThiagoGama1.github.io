@@ -77,7 +77,9 @@
     var suffix = el.dataset.suffix || '';
     // "6º" só faz sentido em português; em inglês vira "6th"
     if (suffix === 'º') suffix = lang === 'pt' ? 'º' : 'th';
-    el.textContent = (el.dataset.prefix || '') + value.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US') + suffix;
+    var dec = +(el.dataset.decimals || 0); // 4,8 em PT, 4.8 em EN
+    el.textContent = (el.dataset.prefix || '') + value.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US',
+      { minimumFractionDigits: dec, maximumFractionDigits: dec }) + suffix;
   }
 
   function runCounter(el) {
@@ -91,7 +93,8 @@
       if (t0 === null) t0 = ts;
       var p = Math.min((ts - t0) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
-      paint(el, Math.round(target * eased));
+      var f = Math.pow(10, +(el.dataset.decimals || 0));
+      paint(el, Math.round(target * eased * f) / f);
       if (p < 1) requestAnimationFrame(step);
       else el.dataset.anim = '0';
     }

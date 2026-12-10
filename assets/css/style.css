@@ -471,6 +471,9 @@ html[data-lang="en"] .langswitch__pill { transform: translateX(38px); }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.1rem; }
 .card--proj { display: flex; flex-direction: column; }
 .card--proj .card__link { margin-top: auto; padding-top: 1.15rem; }
+/* card com mais de um link: o grupo vai para o rodapé, os links lado a lado */
+.card__links { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin-top: auto; padding-top: 1.15rem; }
+.card__links .card__link { margin-top: 0; padding-top: 0; }
 .card--feature { grid-column: span 2; }
 .card--feature .card__title { font-size: 1.7rem; }
 .card--feature .card__desc { font-size: 1rem; max-width: 62ch; }

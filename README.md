@@ -21,8 +21,8 @@ Site pessoal estático, sem build e sem dependências: HTML, CSS e JavaScript pu
 │   ├── css/style.css              # tokens de tema, layout e animações
 │   ├── js/i18n.js                 # dicionário PT + EN
 │   ├── js/main.js                 # idioma, tema, scroll, contadores, menu
-│   ├── Curriculo_Thiago_Gama_v6.pdf # currículo (PT) para download
-│   └── Thiago_Gama_Resume_EN_v6.pdf # currículo (EN), baixado quando o site está em inglês
+│   ├── Curriculo_Thiago_Gama_v7.pdf # currículo (PT) para download
+│   └── Thiago_Gama_Resume_EN_v7.pdf # currículo (EN), baixado quando o site está em inglês
 ├── .nojekyll                      # GitHub Pages serve os arquivos como estão
 └── README.md
 ```
